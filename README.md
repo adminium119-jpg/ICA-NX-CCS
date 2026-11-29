@@ -2,6 +2,10 @@
 
 Índice de ingeniería para especificaciones y experimentos reproducibles de NX-CCS. El repositorio se inicia como espacio de documentación. El código experimental entra por revisión con procedencia y alcance explícitos.
 
+## Continuidad experimental
+
+[Auditoría del 29 de noviembre de 2026](docs/gates/auditoria-continuidad-2026-11-29.md) · Regresión de la API común, revisión de hipótesis, agrupamiento, simulación RTL y validación instrumental acotada.
+
 ## Organización
 
 | Ruta | Contenido |
