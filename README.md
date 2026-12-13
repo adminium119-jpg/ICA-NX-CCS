@@ -2,6 +2,10 @@
 
 Índice de ingeniería para especificaciones y experimentos reproducibles de NX-CCS. El repositorio se inicia como espacio de documentación. El código experimental entra por revisión con procedencia y alcance explícitos.
 
+## Geometría de conocimiento CSC
+
+Diseño experimental de snapshots superpuestos, puertos tipados y selección dispersa de rutas. Incluye el protocolo para verificar derivación y retiro con los mismos testigos que el recorrido de referencia. [Diseño y contraste](docs/architecture/geometria-csc.md)
+
 ## Organización
 
 | Ruta | Contenido |
